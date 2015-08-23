@@ -1,4 +1,3 @@
-#Installing Oracle's JDK on Linux
 This guide aims to walk you though installing Oracle's JDK on Linux.
 
 While there are packages that install JDKs available, they are not the official JDK, and, therefore, might have some differences.
