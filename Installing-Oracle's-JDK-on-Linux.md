@@ -7,7 +7,7 @@ While there are packages that install JDKs available, they are not the official 
 1. This guide does *not* require sudo (assuming that you already have wget installed.  That does require sudo).
 2. This guide assumes that you are comfortable with the following commands:
   1. `cd`
-  2. Nothing else, actually - this tutorial is kinda short.
+  2. Nothing else, actually - this guide is kinda short.
 3. This guide uses the following programs:
   1. A modern shell (The thing that Terminal uses)
   2. `wget`
