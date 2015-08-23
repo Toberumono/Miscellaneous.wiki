@@ -35,11 +35,11 @@ While there are packages that install JDKs available, they are not the official 
 ##Excessive Detail
 This section contains extra details that aren't important to the [Walkthrough](#walkthrough), or, well, any part of this page, really, but might be interesting at some level.
 
-###The Command in Step Three Sure Does a Lot
+###How is the command in step 3 so short?
 Actually, that command just downloads another script that is stored in this repository.  You can check it out here:
 [https://github.com/Toberumono/Miscellaneous/blob/master/java/sudoless_install.sh](https://github.com/Toberumono/Miscellaneous/blob/master/java/sudoless_install.sh)
 
-###Okay, What Does that Script Do?
+###Okay, what does that script do?
 This script really just boils down to executing the commands needed to perform the installation.
 
 1. Creates the directory `$HOME/.jvm`
@@ -51,7 +51,7 @@ This script really just boils down to executing the commands needed to perform t
 6. Calls the `append_paths.sh` script. (Also from this repo)
 7. That's it.
 
-###Okay, What Does the `append_paths.sh` Script Do?
+###Okay, what does the `append_paths.sh` script do?
 This script just adds the necessary export commands the user's appropriate shell profile file.<br>
 Specifically, it adds:
 
