@@ -12,7 +12,8 @@ While there are packages that install JDKs available, they are not the official 
   2. `wget`
     * If you do not have it, `sudo apt-get install wget` or `sudo yum install wget` should do the trick.
   3. That's it.
-4. The JDK will be installed in a folder called `.jvm` in your home directory.  Use `ls -lh $HOME/.jvm` to see what is in it.
+4. The JDK will be installed in a folder called `.jvm` in your home directory.<br>
+  Use `ls -lh $HOME/.jvm` to see what is in it.
 
 ##Walkthrough
 1. Download the appropriate version of the JDK from Oracle's website, here: [http://www.oracle.com/technetwork/java/javase/downloads/index.html](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
