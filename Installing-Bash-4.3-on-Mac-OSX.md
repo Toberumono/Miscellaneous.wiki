@@ -17,8 +17,12 @@ If you are concerned about upgrading your login shell, don't worry - you don't a
 1. If do not have [Homebrew](http://brew.sh) installed, follow the instructions on their homepage, here: [http://brew.sh](http://brew.sh)
 2. Run: `brew install bash`
 3. If you just want the newer version of Bash available for scripts, you're done.  Otherwise, continue.
-4. Run:
+4. Run: `[ "$($(which bash) --version | grep -o 'version [0-9]\+' | sed -e 's/version *//g' -e '2,/^$/ d')" -gt "3" ] && echo 'Success!' || echo 'Failure.'`
+  * If it printed "Failure.", then it did not detect the correct version of Bash.  Make sure that the `brew install bash` command in Step 2 completed successfully.
+  * Otherwise, continue.
+5. Run:
 
     ```bash
-    [ "$(grep $(brew --prefix)/bin/bash /etc/shells)" == "" ] && sudo echo "$(brew --prefix)/bin/bash" >> /etc/shells; sudo chsh -s "$(brew --prefix)/bin/bash"
+    [ -e "$(which bash)" ] && [ "$(grep $(which bash) /etc/shells)" == "" ] && (echo "$(which bash)" | sudo tee -a /etc/shells) > /dev/null; chsh -s "$(which bash)"
     ```
+6. Reopen Terminal.
