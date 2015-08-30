@@ -8,6 +8,17 @@ If you are concerned about upgrading your login shell, don't worry - you don't a
 #Installing Bash Version 4.3+
 **This guide is for Mac OSX ONLY**
 
+##A Few Quick Notes
+1. You only need to do this once.
+2. To Update your shell, run: `brew update && brew upgrade`
+  * This is really just a one-line version of the commands used to install updates for your installed Homebrew packages, so you can use this even if you don't install Bash via Homebrew.
+
+##The Instructions
 1. If do not have [Homebrew](http://brew.sh) installed, follow the instructions on their homepage, here: [http://brew.sh](http://brew.sh)
 2. Run: `brew install bash`
 3. If you just want the newer version of Bash available for scripts, you're done.  Otherwise, continue.
+4. Run:
+
+    ```bash
+    [ "$(grep $(brew --prefix)/bin/bash /etc/shells)" == "" ] && sudo echo "$(brew --prefix)/bin/bash" >> /etc/shells; sudo chsh -s "$(brew --prefix)/bin/bash"
+    ```
