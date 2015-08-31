@@ -28,7 +28,7 @@ If you are concerned about upgrading your login shell, don't worry - you don't a
 5. Run:
 
     ```bash
-    [ -e "$(which bash)" ] && [ "$(grep $(which bash) /etc/shells)" == "" ] && (echo "$(which bash)" | sudo tee -a /etc/shells) > /dev/null; chsh -s "$(which bash)"
+    [ -e "$(which bash)" ] && [ "$(grep $(which bash) /etc/shells)" == "" ] && (echo "$(which bash)" | sudo tee -a /etc/shells) && chsh -s "$(which bash)"
     ```
   * This command checks to be sure that bash exists, then adds the path to the shells file if needed, and then sets the user's shell.  This will require sudo permissions.
 6. All Done! Reopen Terminal to begin using the modern version of Bash.
