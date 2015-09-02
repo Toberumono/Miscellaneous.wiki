@@ -16,7 +16,7 @@ Title aside, this is really just a collection of commands that I run on any new 
 
 ###Utilities
 1. Run: `brew install git git-flow`
-2. Install GCC.  Run:
+2. Install and link GCC.  Run:
 
     ```bash
     bash <(wget -qO - "https://raw.githubusercontent.com/Toberumono/Miscellaneous/master/common/brew_gcc.sh")
