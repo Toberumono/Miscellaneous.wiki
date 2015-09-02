@@ -1,4 +1,5 @@
-Title aside, this is really just a collection of commands that I run on any new Mac OSX installation.
+Title aside, this is really just a collection of commands that I run on any new Mac OSX installation.<br>
+**NOTE**: These *all* assume that your main shell is Bash.
 
 #Before Starting
 1. Follow my guide for upgrading Bash to the latest version, here: [https://github.com/Toberumono/Miscellaneous/wiki/Installing-Bash-4.3-on-Mac-OSX](https://github.com/Toberumono/Miscellaneous/wiki/Installing-Bash-4.3-on-Mac-OSX).  This will ensure that you have the basic software all set, and will ensure compatibility with all of the commands in this guide.
@@ -26,7 +27,7 @@ Title aside, this is really just a collection of commands that I run on any new 
     ```bash
     (echo "" && echo 'export CLICOLOR=1') >> ~/.bash_profile
     ```
-4. If you have [Sublime Text 2](http://www.sublimetext.com/2), run:
+4. If you have [Sublime Text 2](http://www.sublimetext.com/2) and want to be able to open files in it from Bash, run:
 
     ```bash
     (echo "" && echo 'alias sublime="/Applications/Sublime\ Text\ 2.app/Contents/SharedSupport/bin/subl"') >> ~/.bash_profile
