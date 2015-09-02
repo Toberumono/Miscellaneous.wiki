@@ -1,5 +1,4 @@
-Title aside, this is really just a collection of commands that I run on any new Mac OSX installation.<br>
-**NOTE**: These *all* assume that your main shell is Bash.
+Title aside, this is really just a collection of commands that I run on any new Mac OSX installation.
 
 #Before Starting
 1. Follow my guide for upgrading Bash to the latest version, here: [https://github.com/Toberumono/Miscellaneous/wiki/Installing-Bash-4.3-on-Mac-OSX](https://github.com/Toberumono/Miscellaneous/wiki/Installing-Bash-4.3-on-Mac-OSX).  This will ensure that you have the basic software all set, and will ensure compatibility with all of the commands in this guide.
@@ -7,8 +6,9 @@ Title aside, this is really just a collection of commands that I run on any new 
 #The Actual Guide
 
 ##A Few Quick Notes
-1. This guide is broken up into sections so that you can better pick which pieces you want.
-2. Other than the [Common](#Common) section, all of the sections are optional and independent of each other.
+1. These **all** assume that your main shell is Bash
+2. This guide is broken up into sections so that you can better pick which pieces you want.
+3. Other than the [Common](#Common) section, all of the sections are optional and independent of each other.
 
 ##Common
 1. Run: `brew install wget`
