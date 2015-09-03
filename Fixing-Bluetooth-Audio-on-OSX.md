@@ -1,4 +1,4 @@
-If your Bluetooth audio experience with recent OSX operating systems is anything like mine, then you've probably already given up and are just using a cable with your nice Bluetooth headphones.  However, never fear.  Copy and paste this magic formula into Terminal and it'll hopefully work. (It did for me)
+If your Bluetooth audio experience with recent OSX operating systems is anything like mine, then you've probably already given up and are just using a cable with your nice Bluetooth headphones.  However, never fear.  Copy and paste this magic formula into Terminal, hit enter, then reboot, and it'll hopefully work. (It did for me)
 
 ```bash
 defaults write com.apple.BluetoothAudioAgent "Apple Bitpool Max (editable)" 80
